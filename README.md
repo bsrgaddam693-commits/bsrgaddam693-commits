@@ -1,16 +1,103 @@
-## Hi there 👋
+ <p align="center">
+  <img src="profile-banner.png" width="100%">
+</p>
 
-<!--
-**bsrgaddam693-commits/bsrgaddam693-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">👋 Hi, I'm Rakesh Kumar Geddam</h2>
 
-Here are some ideas to get you started:
+<h3 align="center">💻 Java Full Stack Developer | Aspiring Software Engineer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building real-world applications using Java, Spring Boot, React.js and MySQL.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Graduate in Computer Science.
+- 💻 Passionate about Java Full Stack Development.
+- 🌱 Currently strengthening my skills in Java, Spring Boot, React.js and SQL.
+- 🔭 Building real-world full-stack web applications.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Enjoy solving problems and learning new technologies.
+- 🎯 Aspiring to become a Software Engineer.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+Java | Python | JavaScript
+
+**Frontend Development**
+
+HTML5 | CSS3 | React.js | Bootstrap
+
+**Backend Development**
+
+Java | Spring Boot | REST APIs
+
+**Database**
+
+MySQL | SQL
+
+**Tools & Technologies**
+
+Git | GitHub | Eclipse | VS Code | Postman
+
+---
+
+## 🚀 Featured Projects
+
+🏏 1. CrickTou – Cricket Application
+
+🏏 Developed a cricket-focused application to provide an engaging cricket information experience.
+
+📊 Designed user-friendly interfaces for displaying cricket-related information.
+
+💻 Focused on creating a responsive and interactive user experience.
+
+⚡ Applied frontend development concepts to build application components.
+
+🎯 Improved practical knowledge of application development and UI design.
+
+Technologies: HTML | CSS | JavaScript | React.js | Java
+
+📈 2. MyStockTracker – Stock Tracking Application
+
+📊 Developed a stock tracking application to monitor stock-related information.
+
+📉 Focused on displaying stock data in an organized and understandable format.
+
+💻 Designed an interactive and user-friendly application interface.
+
+⚙️ Applied programming concepts to organize and manage application data.
+
+🚀 Strengthened practical knowledge of application development and problem-solving.
+
+Technologies: Java | Spring Boot | React.js | MySQL | REST APIs
+
+
+
+---
+
+## 🎓 Education
+
+- **B.Tech:** DNR College of Engineering and Technology.
+- **Diploma:** SMT. B. Seetha Polytechnic.
+- **SSC:** PLSZPP Boys Government High School.
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL.
+- GitHub: https://github.com/bsrgaddam693-commits
+- Email: Add your professional email address.
+
+---
+
+<p align="center">
+  💡 Keep Learning | Keep Building | Keep Growing 🚀
+</p>
