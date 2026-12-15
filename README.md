@@ -84,10 +84,11 @@ Technologies: Java | Spring Boot | React.js | MySQL | REST APIs
 
 ## 🎓 Education
 
-- **B.Tech:** DNR College of Engineering and Technology.
-- **Diploma:** SMT. B. Seetha Polytechnic.
-- **SSC:** PLSZPP Boys Government High School.
-
+| Qualification | Institution | Score |
+|---|---|---|
+| B.Tech – CSE | DNR College of Engineering and Technology | 7.4 CGPA |
+| Diploma | SMT. B. Seetha Polytechnic, Bhimavaram | 7.3 CGPA |
+| SSC | ZP High School, Doddipatla | 10 CGPA |
 ---
 
 ## 🤝 Connect With Me
