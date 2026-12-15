@@ -2,13 +2,13 @@
   <img src="./Rakesh%20Kumar%20Geddam%20Developer%20Banner.png" width="100%">
 </p>
 
-<h2 align="center">👋 Hi, I'm Rakesh Kumar Geddam</h2>
+# 👋 Hi, I'm Rakesh Kumar Geddam
 
-<h3 align="center">💻 Java Full Stack Developer | Aspiring Software Engineer</h3>
+\<h3 align="center">💻 Java Full Stack Developer | Aspiring Software Engineer\</h3>
 
-<p align="center">
-  Building real-world applications using Java, Spring Boot, React.js and MySQL.
-</p>
+\<p align="center">
+&#x20; 🚀 Building real-world applications using Java, Spring Boot, React.js and MySQL.
+\</p>
 
 ---
 
@@ -26,79 +26,94 @@
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### 💻 Programming Languages
 
-Java | JavaScript
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+\</p>
 
-**Frontend Development**
+### 🎨 Frontend Development
 
-HTML5 | CSS3 | React.js | Bootstrap
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React.js-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>
+\</p>
 
-**Backend Development**
+### ⚙️ Backend Development
 
-Java | Spring Boot | REST APIs
+\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)"/> \</p>
 
-**Database**
+### 🗄️ Database
 
-MySQL | SQL
+\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)"/> \</p>
 
-**Tools & Technologies**
+### 🔧 Tools & Technologies
 
-Git | GitHub | Eclipse | VS Code | Postman
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge\&logo=eclipseide\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-🏏 1. CrickTou – Cricket Application
+### 🏏 1. CrickTou – Cricket Application
 
-🏏 Developed a cricket-focused application to provide an engaging cricket information experience.
+- 🏏 Developed a cricket-focused application to provide an engaging cricket information experience.
+- 📊 Designed user-friendly interfaces for displaying cricket-related information.
+- 💻 Focused on creating a responsive and interactive user experience.
+- ⚡ Applied frontend development concepts to build application components.
+- 🎯 Improved practical knowledge of application development and UI design.
 
-📊 Designed user-friendly interfaces for displaying cricket-related information.
+**🧰 Technologies:** HTML | CSS | JavaScript | React.js | Java
 
-💻 Focused on creating a responsive and interactive user experience.
+### 📈 2. MyStockTracker – Stock Tracking Application
 
-⚡ Applied frontend development concepts to build application components.
+- 📊 Developed a stock tracking application to monitor stock-related information.
+- 📉 Focused on displaying stock data in an organized and understandable format.
+- 💻 Designed an interactive and user-friendly application interface.
+- ⚙️ Applied programming concepts to organize and manage application data.
+- 🚀 Strengthened practical knowledge of application development and problem-solving.
 
-🎯 Improved practical knowledge of application development and UI design.
-
-Technologies: HTML | CSS | JavaScript | React.js | Java
-
-📈 2. MyStockTracker – Stock Tracking Application
-
-📊 Developed a stock tracking application to monitor stock-related information.
-
-📉 Focused on displaying stock data in an organized and understandable format.
-
-💻 Designed an interactive and user-friendly application interface.
-
-⚙️ Applied programming concepts to organize and manage application data.
-
-🚀 Strengthened practical knowledge of application development and problem-solving.
-
-Technologies: Java | Spring Boot | React.js | MySQL | REST APIs
-
-
+**🧰 Technologies:** Java | Spring Boot | React.js | MySQL | REST APIs
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Score |
-|---|---|---|
-| B.Tech – CSE | DNR College of Engineering and Technology | 7.4 CGPA |
-| Diploma | SMT. B. Seetha Polytechnic, Bhimavaram | 7.3 CGPA |
-| SSC | ZP High School, Doddipatla | 10 CGPA |
+| 🎓 Qualification | 🏫 Institution                            | 🏆 Score |
+| ---------------- | ----------------------------------------- | -------- |
+| B.Tech – CSE     | DNR College of Engineering and Technology | 7.4 CGPA |
+| Diploma          | SMT. B. Seetha Polytechnic, Bhimavaram    | 7.3 CGPA |
+| SSC              | ZP High School, Doddipatla                | 10 CGPA  |
+
 ---
+
+
 
 ## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/rakesh-kumar-g-0a433831b
-- GitHub: https://github.com/bsrgaddam693-commits
-- Email: bsrgaddam693@gmail.com
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/rakesh-kumar-g-0a433831b](https://www.linkedin.com/in/rakesh-kumar-g-0a433831b)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/bsrgaddam693-commits](https://github.com/bsrgaddam693-commits)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:bsrgaddam693\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center">
-  💡 Keep Learning | Keep Building | Keep Growing 🚀
-</p>
+\<h3 align="center">💡 Keep Learning | Keep Building | Keep Growing 🚀\</h3>
+
+\<h4 align="center">⭐ Thanks for visiting my GitHub profile! ⭐\</h4>
+
+
+
+
+
