@@ -28,7 +28,7 @@
 
 **Programming Languages**
 
-Java | Python | JavaScript
+Java | JavaScript
 
 **Frontend Development**
 
