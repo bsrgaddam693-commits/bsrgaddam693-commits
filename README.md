@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="profile-banner.png" width="100%">
+  <img src="./Rakesh%20Kumar%20Geddam%20Developer%20Banner.png" width="100%">
 </p>
 
 <h2 align="center">👋 Hi, I'm Rakesh Kumar Geddam</h2>
