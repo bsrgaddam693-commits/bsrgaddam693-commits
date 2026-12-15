@@ -92,9 +92,9 @@ Technologies: Java | Spring Boot | React.js | MySQL | REST APIs
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL.
+- LinkedIn: https://www.linkedin.com/in/rakesh-kumar-g-0a433831b
 - GitHub: https://github.com/bsrgaddam693-commits
-- Email: Add your professional email address.
+- Email: bsrgaddam693@gmail.com
 
 ---
 
